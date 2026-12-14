@@ -7,3 +7,5 @@ vim.opt.termguicolors = true
 require("langmapper").automapping({ global = true, buffer = true })
 
 vim.lsp.enable("ada_ls")
+
+vim.o.exrc = true
